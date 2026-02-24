@@ -19,3 +19,8 @@ print(fstring)
 print(repr(name))  # raw string. So it prints   `'john'`
 print(dir(name))
 print(numbers)
+
+# there is no constant keyword in Python but by convention we use uppercase variable names to indicate that they should not be changed
+PI = 3.14159
+GRAVITY = 9.81
+SPEED_OF_LIGHT = 299792458
