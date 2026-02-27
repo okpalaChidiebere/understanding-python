@@ -7,6 +7,9 @@ scores = [90, 85, 88] # Array (list in Python)
 mixed = [1, "hello", True, price]
 fstring = f"name = {name}, age = {age}"
 
+empty_list = []      # empty list or empty_list = list() # alternative way to create an empty list
+empty_dict = {}      # empty dictionary or empty_dict = dict() # alternative way to create an empty dictionary
+empty_tuple = ()     # empty tuple or empty_tuple = tuple() # alternative way to create an empty tuple
 
 scores.append(4) # add one item
 scores.extend([5, 6]) # add multiple items; shortcut for extend is scores += [5, 6]
